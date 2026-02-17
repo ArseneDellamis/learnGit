@@ -1,0 +1,2 @@
+git init - initialises a git repository in directory
+git status- check the status of our repository
